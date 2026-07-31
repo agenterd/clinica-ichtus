@@ -19,3 +19,6 @@ Thumbs.db
 *.swp
 .idea/
 .vscode/
+__pycache__/
+*.pyc
+scripts/_audit_out.txt
