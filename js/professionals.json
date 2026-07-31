@@ -1,0 +1,289 @@
+[
+  {
+    "area": "ADMINISTRACION",
+    "profesionales": [
+      {
+        "nombre": "Catherine Fuentes",
+        "cargo": "Directora Técnica",
+        "especialidad": "Directora Técnica",
+        "rut": "",
+        "slug": "catherine-fuentes",
+        "foto": "catherine-fuentes-caamano"
+      },
+      {
+        "nombre": "Carlos Maureira",
+        "cargo": "Administrador",
+        "especialidad": "Administrador",
+        "rut": "",
+        "slug": "carlos-maureira"
+      }
+    ]
+  },
+  {
+    "area": "AREA MEDICINA",
+    "profesionales": [
+      {
+        "nombre": "Lianet Perez Esquivel",
+        "cargo": "Médico / Neuróloga",
+        "especialidad": "Médico / Neuróloga",
+        "rut": "28673654-8",
+        "slug": "lianet-perez-esquivel"
+      },
+      {
+        "nombre": "Gerardo Jaeschke Ubiergo",
+        "cargo": "Ginecólogo",
+        "especialidad": "Ginecólogo",
+        "rut": "16367528-5",
+        "slug": "gerardo-jaeschke-ubiergo"
+      },
+      {
+        "nombre": "Ariel Carrera Abreu",
+        "cargo": "Cirugía Gástrica / Bariátrica",
+        "especialidad": "Cirugía Gástrica / Bariátrica",
+        "rut": "25249911-3",
+        "slug": "ariel-carrera-abreu"
+      },
+      {
+        "nombre": "Katherine Silva Valverde",
+        "cargo": "Fonoaudióloga",
+        "especialidad": "Fonoaudióloga",
+        "rut": "20127981-K",
+        "slug": "katherine-silva-valverde"
+      },
+      {
+        "nombre": "Paz Silva Bahamondes",
+        "cargo": "Matrona",
+        "especialidad": "Matrona",
+        "rut": "19756010-K",
+        "slug": "paz-silva-bahamondes"
+      },
+      {
+        "nombre": "Fabiola Sáez Valdés",
+        "cargo": "Matrona",
+        "especialidad": "Matrona",
+        "rut": "20673165-6",
+        "slug": "fabiola-saez-valdes"
+      },
+      {
+        "nombre": "Valentina Castro Aguiló",
+        "cargo": "Matrona",
+        "especialidad": "Matrona",
+        "rut": "18949609-5",
+        "slug": "valentina-castro-aguilo"
+      },
+      {
+        "nombre": "Stephanie Garrido González",
+        "cargo": "Nutricionista",
+        "especialidad": "Nutricionista",
+        "rut": "18841147-9",
+        "slug": "stephanie-garrido-gonzalez"
+      },
+      {
+        "nombre": "Emilio Figueroa Mejías",
+        "cargo": "Kinesiólogo",
+        "especialidad": "Kinesiólogo",
+        "rut": "17024495-8",
+        "slug": "emilio-figueroa-mejias"
+      },
+      {
+        "nombre": "Angela Saravia González",
+        "cargo": "Kinesióloga",
+        "especialidad": "Kinesióloga",
+        "rut": "20634667-1",
+        "slug": "angela-saravia-gonzales"
+      },
+      {
+        "nombre": "Javier Arredondo Valdivia",
+        "cargo": "Psicólogo",
+        "especialidad": "Psicólogo",
+        "rut": "12484084-8",
+        "slug": "javier-arredondo-valdivia"
+      },
+      {
+        "nombre": "Alejandro Campos Briones",
+        "cargo": "Psicólogo",
+        "especialidad": "Psicólogo",
+        "rut": "16372526-6",
+        "slug": "alejandro-campos-briones"
+      }
+    ]
+  },
+  {
+    "area": "AREA DENTAL",
+    "profesionales": [
+      {
+        "nombre": "Jose Mora Arce",
+        "cargo": "Ortodoncia",
+        "especialidad": "Ortodoncia",
+        "rut": "17133921-9",
+        "slug": "jose-mora-arce"
+      },
+      {
+        "nombre": "Felipe Berrios Riquelme",
+        "cargo": "Ortodoncia",
+        "especialidad": "Ortodoncia",
+        "rut": "17518019-2",
+        "slug": "felipe-berrios-riquelme"
+      },
+      {
+        "nombre": "Adriana Carrillo Angarita",
+        "cargo": "Ortodoncia",
+        "especialidad": "Ortodoncia",
+        "rut": "14679234-0",
+        "slug": "adriana-carrillo-angarita"
+      },
+      {
+        "nombre": "Muriel Rivas Sanchez",
+        "cargo": "Ortodoncia",
+        "especialidad": "Ortodoncia",
+        "rut": "13026443-3",
+        "slug": "muriel-rivas-sanchez"
+      },
+      {
+        "nombre": "Andrei Morgado Ibar",
+        "cargo": "Ortodoncia",
+        "especialidad": "Ortodoncia",
+        "rut": "17915259-2",
+        "slug": "andrei-morgado-ibar"
+      },
+      {
+        "nombre": "Javier Montecinos Nuñez",
+        "cargo": "Periodoncista / Implante",
+        "especialidad": "Periodoncista / Implante",
+        "rut": "15725530-4",
+        "slug": "javier-montecinos-nunez"
+      },
+      {
+        "nombre": "Constanza Zuloaga Rojas",
+        "cargo": "Endodoncista",
+        "especialidad": "Endodoncista",
+        "rut": "16009439-7",
+        "slug": "constanza-zuloaga-rojas"
+      },
+      {
+        "nombre": "Patricio Celedón Olivera",
+        "cargo": "Cirujano Maxilofacial / Implantólogo",
+        "especialidad": "Cirujano Maxilofacial / Implantólogo",
+        "rut": "16940710-K",
+        "slug": "patricio-celedon-olivera"
+      },
+      {
+        "nombre": "Maria Cardenas Camus",
+        "cargo": "Odontopediatra",
+        "especialidad": "Odontopediatra",
+        "rut": "10248362-6",
+        "slug": "maria-cardenas-camus"
+      },
+      {
+        "nombre": "Josefina Acevedo Rada",
+        "cargo": "Odontopediatra",
+        "especialidad": "Odontopediatra",
+        "rut": "19245783-1",
+        "slug": "josefina-acevedo-rada"
+      },
+      {
+        "nombre": "Sebastian Araneda Vergara",
+        "cargo": "Dentista General",
+        "especialidad": "Dentista General",
+        "rut": "19361955-K",
+        "slug": "sebastian-araneda-vergara"
+      },
+      {
+        "nombre": "Piera Barrera Chapa",
+        "cargo": "Dentista General / Estética Facial",
+        "especialidad": "Dentista General / Estética Facial",
+        "rut": "18862635-1",
+        "slug": "piera-barrera-chapa"
+      },
+      {
+        "nombre": "Camila Olmos Jimenez",
+        "cargo": "Dentista General",
+        "especialidad": "Dentista General",
+        "rut": "20352402-1",
+        "slug": "camila-olmos-jimenez"
+      },
+      {
+        "nombre": "Camila Navea Castro",
+        "cargo": "Dentista General",
+        "especialidad": "Dentista General",
+        "rut": "19959899-6",
+        "slug": "camila-navea-castro"
+      },
+      {
+        "nombre": "Hector Torres Orellana",
+        "cargo": "Dentista General",
+        "especialidad": "Dentista General",
+        "rut": "17859061-8",
+        "slug": "hector-torres-orellana"
+      },
+      {
+        "nombre": "Catherine Fuentes Caamaño",
+        "cargo": "Dentista General / Rehabilitación / Ortodoncia Interceptiva",
+        "especialidad": "Dentista General / Rehabilitación / Ortodoncia Interceptiva",
+        "rut": "17728302-9",
+        "slug": "catherine-fuentes-caamano"
+      },
+      {
+        "nombre": "Liz Ordoñez Palomino",
+        "cargo": "Dentista General",
+        "especialidad": "Dentista General",
+        "rut": "21689085-K",
+        "slug": "liz-ordonez-palomino"
+      },
+      {
+        "nombre": "Pablo Rojas Diaz",
+        "cargo": "Dentista General / Endodoncia",
+        "especialidad": "Dentista General / Endodoncia",
+        "rut": "18229465-9",
+        "slug": "pablo-rojas-diaz"
+      }
+    ]
+  },
+  {
+    "area": "RECEPCION",
+    "profesionales": [
+      {
+        "nombre": "Miguel Fuentes",
+        "cargo": "Supervisor",
+        "especialidad": "Supervisor",
+        "rut": "20473390-2",
+        "slug": "miguel-fuentes"
+      },
+      {
+        "nombre": "Elena Allendes",
+        "cargo": "Recepción",
+        "especialidad": "Recepción",
+        "rut": "20330068-9",
+        "slug": "elena-allendes"
+      },
+      {
+        "nombre": "Elkis Moreno",
+        "cargo": "Recepción",
+        "especialidad": "Recepción",
+        "rut": "28842002-5",
+        "slug": "elkis-moreno"
+      },
+      {
+        "nombre": "Madelaine Barrera",
+        "cargo": "Recepción",
+        "especialidad": "Recepción",
+        "rut": "17070041-4",
+        "slug": "madelaine-barrera"
+      },
+      {
+        "nombre": "Camilo Morales",
+        "cargo": "Recepción",
+        "especialidad": "Recepción",
+        "rut": "16257718-2",
+        "slug": "camilo-morales"
+      },
+      {
+        "nombre": "Javiera Leiva",
+        "cargo": "Recepción",
+        "especialidad": "Recepción",
+        "rut": "21138163-9",
+        "slug": "javiera-leiva"
+      }
+    ]
+  }
+]
