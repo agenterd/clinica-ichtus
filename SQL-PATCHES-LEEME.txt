@@ -1,0 +1,20 @@
+Parches SQL en esta carpeta (misma BD en hosting: clinic29_plataforma_ictus)
+Ejecutar en phpMyAdmin cuando corresponda. No cambian usuario/clave de MySQL.
+
+Orden sugerido (cafetería / UTF-8 recientes):
+
+  1. clinic29_patch_cafeteria.sql
+  2. clinic29_patch_cafeteria_instagram_feed.sql
+  3. clinic29_patch_cafeteria_topbar_fields.sql
+  4. clinic29_patch_utf8_cafeteria.sql
+  5. clinic29_patch_utf8_titles.sql
+  6. clinic29_patch_youtube_settings.sql   (YouTube, email, Pasaje Doce 902)
+  7. clinic29_patch_catherine_camano_photo.sql   (foto profesional Catherine)
+  8. clinic29_patch_meta_share_utf8.sql          (meta UTF-8 + og:image logo)
+  9. clinic29_patch_utf8_complete.sql            (UTF-8 global títulos/menú/meta — RECOMENDADO en hosting)
+ 10. clinic29_patch_bot_table.sql                 (asistente ayuda panel admin — tabla bot)
+
+Si una columna ya existe (#1060), omite esa linea ALTER y sigue con el resto.
+Si falta cafeteria_settings (#1146), omite el bloque 6 de utf8_complete.
+
+Sitio ya en linea (datos generales): clinic29_patch_production_datos.sql
