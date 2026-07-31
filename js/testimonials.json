@@ -1,0 +1,42 @@
+[
+  {
+    "autor": "Angela Salinas",
+    "rol": "Paciente dental",
+    "texto": "Son muy profesionales al momento de sus procesos, aparte de amables y preocupados de que quede conforme con el trabajo que ellos dan. Los recomiendo.",
+    "estrellas": 5,
+    "slug": "angela-salinas",
+    "destacado": true
+  },
+  {
+    "autor": "Carlos Vega",
+    "rol": "Paciente",
+    "texto": "Excelente atención, desde la recepción hasta el tratamiento. Clínica Ichtus es sin duda la mejor opción en Colina.",
+    "estrellas": 5,
+    "slug": "carlos-vega",
+    "destacado": true
+  },
+  {
+    "autor": "María González",
+    "rol": "Paciente ortodoncia",
+    "texto": "Me hicieron sentir muy cómoda durante mi tratamiento de ortodoncia. El equipo es cercano y explica cada paso con paciencia.",
+    "estrellas": 5,
+    "slug": "maria-gonzalez",
+    "destacado": true
+  },
+  {
+    "autor": "Patricia Ruiz",
+    "rol": "Paciente pediatría",
+    "texto": "Llevé a mi hija a odontopediatría y la experiencia fue excelente. Profesionales, amables y muy buenos con los niños.",
+    "estrellas": 5,
+    "slug": "patricia-ruiz",
+    "destacado": true
+  },
+  {
+    "autor": "Rodrigo Muñoz",
+    "rol": "Paciente medicina general",
+    "texto": "Atención médica rápida y resolutiva. Pude agendar hora sin complicaciones y me entregaron el diagnóstico claro el mismo día.",
+    "estrellas": 5,
+    "slug": "rodrigo-munoz",
+    "destacado": true
+  }
+]
