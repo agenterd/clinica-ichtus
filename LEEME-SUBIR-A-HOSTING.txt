@@ -1,0 +1,37 @@
+﻿================================================================================
+COPIA COMPLETA PARA HOSTING - clinicaichtus.cl
+================================================================================
+Generada con build-produccion.ps1. Todo en esta carpeta ya va en modo PRODUCCION.
+
+COMO SUBIR (FileZilla / Administrador de archivos)
+--------------------------------------------------
+1) cPanel â†’ Dominios â†’ anota el "Directorio del documento" (ej. public_html).
+2) Sube TODO el CONTENIDO de esta carpeta produccion/ a esa ruta:
+      index.php, includes/, assets/, plataforma-ictus/, .htaccess, etc.
+   NO subas la carpeta "produccion" como subcarpeta (evita .../public_html/produccion/index.php).
+
+3) Base de datos PRODUCCION (phpMyAdmin, clinic29_plataforma_ictus):
+   - Ver IMPORTAR-BD-PRODUCCION.txt en esta carpeta.
+   - Patch (sitio ya en linea): clinic29_patch_production_datos.sql
+   - Desde cero: clinic29_plataforma_ictus.sql
+
+4) Permisos 755 o 775:
+      plataforma-ictus/storage/
+      plataforma-ictus/bootstrap/cache/
+      assets/img/uploads/
+
+5) PHP 8.2 en el dominio. Prueba:
+      https://clinicaichtus.cl/diagnostico-ictus.php
+      https://clinicaichtus.cl/
+      https://clinicaichtus.cl/login
+
+6) Borra diagnostico-ictus.php del servidor cuando funcione.
+
+REGENERAR esta carpeta en tu PC:
+   powershell -ExecutionPolicy Bypass -File c:\xampp\htdocs\ictus\build-produccion.ps1
+
+Al regenerar, se CONSERVAN includes/cms-config.php y plataforma-ictus/.env
+que ya existan en produccion/ (no se copia la BD de desarrollo con root).
+
+La copia de desarrollo sigue en c:\xampp\htdocs\ictus\ (sin tocar).
+================================================================================
