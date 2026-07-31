@@ -1,0 +1,17 @@
+﻿================================================================================
+sync-produccion-solo-codigo.ps1
+================================================================================
+Copia a produccion/ todo el sitio para subir al hosting, INCLUIDOS los .sql:
+
+  clinic29_patch_*.sql  â†’ ejecutar en phpMyAdmin (BD clinic29_plataforma_ictus)
+  clinic29_plataforma_ictus.sql, clinic29_patch_production_datos.sql, etc.
+
+Lo UNICO que NO se mezcla son las CREDENCIALES de conexion:
+
+  produccion/includes/cms-config.php     (sitio publico PHP)
+  produccion/plataforma-ictus/.env       (Laravel admin)
+
+Desarrollo (XAMPP) sigue con root / plataforma_ictus en la carpeta ictus/ raiz.
+
+Sube al servidor el CONTENIDO de produccion/ (no la carpeta "produccion" anidada).
+================================================================================
