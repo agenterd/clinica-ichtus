@@ -1,0 +1,53 @@
+# =============================================================================
+# PRODUCCIÓN hosting.cl — clinicaichtus.cl (raíz public_html)
+# =============================================================================
+# CHECKLIST (404 en /index.php = falta el archivo en la raíz del dominio):
+#   1) En Administrador de archivos, abre public_html (NO public_html/ictus salvo que
+#      el dominio apunte ahí). Debe existir: index.php, includes/, plataforma-ictus/
+#   2) Sube el CONTENIDO de la carpeta local ictus/  →  directo en public_html/
+#   3) Renombra este archivo a .htaccess (backup del anterior si existe)
+#   4) MySQL: importa clinic29_plataforma_ictus.sql en la BD de cPanel
+#   5) plataforma-ictus/.env → DB_* de cPanel, APP_URL=https://clinicaichtus.cl/plataforma-ictus/public
+#      CACHE_STORE=file  (evita error "Table cache doesn't exist" al hacer login)
+#   6) includes/cms-config.php → mismos DB_HOST (localhost), usuario y contraseña
+#   7) PHP 8.1+ en el dominio (MultiPHP Manager)
+# =============================================================================
+# El sitio NO va en /ictus/ en producción; va en la raíz del dominio.
+# =============================================================================
+
+DirectoryIndex index.php index.html
+
+AddDefaultCharset UTF-8
+
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# Enlaces viejos tipo /ictus/index.php → /
+RewriteRule ^ictus/?(.*)$ /$1 [R=301,L]
+
+# Atajo login y admin → Laravel (solo GET; el formulario POST va a .../public/login)
+RewriteCond %{REQUEST_METHOD} !POST
+RewriteRule ^login/?$ /plataforma-ictus/public/login [R=301,L]
+
+RewriteCond %{REQUEST_METHOD} !POST
+RewriteRule ^admin/?(.*)$ /plataforma-ictus/public/admin/$1 [R=301,L]
+
+# Carpeta Laravel, pagos Flow y archivos que existen: servir normal
+RewriteRule ^plataforma-ictus(?:/|$) - [L]
+RewriteRule ^flow(?:/|$) - [L]
+
+# Home: index.html → index.php
+RewriteRule ^index\.html$ /index.php [R=301,L]
+
+# contacto.html → contacto.php (si existe el .php)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+)\.html$ $1.php [R=301,L]
+</IfModule>
+
+# PHP 8.1+ (hosting.cl — descomenta solo si el selector de PHP no aplica al dominio)
+# AddHandler application/x-httpd-ea-php81 .php
