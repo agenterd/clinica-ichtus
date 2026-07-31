@@ -1,0 +1,83 @@
+{
+  "hero-01-smile-woman": {
+    "webp": "assets/img/hero-01-smile-woman.webp",
+    "alt": "Sonrisa saludable Clínica Ichtus",
+    "source": "_demo_hero-01-smile-woman.jpg"
+  },
+  "hero-02-bearded-pro": {
+    "webp": "assets/img/hero-02-bearded-pro.webp",
+    "alt": "Profesional Clínica Ichtus",
+    "source": "WhatsApp Image 2025-07-15 at 15.24.44.jpeg"
+  },
+  "hero-03-karina": {
+    "webp": "assets/img/hero-03-karina.webp",
+    "alt": "Atención dental Clínica Ichtus",
+    "source": "WhatsApp Image 2025-07-15 at 15.24.41.jpeg"
+  },
+  "hero-04-muriel": {
+    "webp": "assets/img/hero-04-muriel.webp",
+    "alt": "Clínica Ichtus Colina",
+    "source": "WhatsApp Image 2025-07-15 at 15.24.40 (1).jpeg"
+  },
+  "about-dental-care": {
+    "webp": "assets/img/about-dental-care.webp",
+    "alt": "Atención odontológica Clínica Ichtus",
+    "source": "WhatsApp Image 2025-07-15 at 15.24.42 (1).jpeg"
+  },
+  "about-clinic-team": {
+    "webp": "assets/img/about-clinic-team.webp",
+    "alt": "Equipo Clínica Ichtus",
+    "source": "WhatsApp Image 2025-07-15 at 15.24.39.jpeg"
+  },
+  "clinic-dental-care": {
+    "webp": "assets/img/clinic-dental-care.webp",
+    "alt": "Paciente en control de ortodoncia en Clínica Ichtus Colina",
+    "source": "stock/clinic-dental-care.jpg",
+    "credit": "Andrew Lozovyi / Depositphotos #245269066"
+  },
+  "gallery-waiting-jose": {
+    "webp": "assets/img/gallery-waiting-jose.webp",
+    "alt": "Sala de espera Clínica Ichtus",
+    "source": "WhatsApp Image 2025-07-15 at 15.24.40.jpeg"
+  },
+  "gallery-box-emilio": {
+    "webp": "assets/img/gallery-box-emilio.webp",
+    "alt": "Box dental Clínica Ichtus",
+    "source": "WhatsApp Image 2025-07-15 at 15.24.42 (1).jpeg"
+  },
+  "gallery-values": {
+    "webp": "assets/img/gallery-values.webp",
+    "alt": "Valores Clínica Ichtus",
+    "source": "brandbook_page_10.png"
+  },
+  "cta-smile": {
+    "webp": "assets/img/cta-smile.webp",
+    "alt": "Promoción Clínica Ichtus",
+    "source": "WhatsApp Image 2025-07-15 at 15.24.45.jpeg"
+  },
+  "page-hero-clinic": {
+    "webp": "assets/img/page-hero-clinic.webp",
+    "alt": "Instalaciones Clínica Ichtus",
+    "source": "WhatsApp Image 2025-07-15 at 15.24.40.jpeg"
+  },
+  "page-hero-contact": {
+    "webp": "assets/img/page-hero-contact.webp",
+    "alt": "Contacto Clínica Ichtus",
+    "source": "WhatsApp Image 2025-07-15 at 15.24.42.jpeg"
+  },
+  "plan-ortodoncia": {
+    "webp": "assets/planes/plan1.webp",
+    "alt": "Ortodoncia Dr Mora y Dr Andrei",
+    "source": "plan1-origin.jpeg"
+  },
+  "plan-limpieza": {
+    "webp": "assets/planes/plan2.webp",
+    "alt": "Limpieza óxido nitroso",
+    "source": "plan2-origin.jpeg"
+  },
+  "plan-blanqueamiento": {
+    "webp": "assets/planes/plan3.webp",
+    "alt": "Blanqueamiento dental",
+    "source": "plan3-origin.jpeg"
+  }
+}
