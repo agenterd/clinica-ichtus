@@ -1,0 +1,27 @@
+DirectoryIndex index.php index.html
+
+AddDefaultCharset UTF-8
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Atajos → panel Laravel (GET; POST va directo a plataforma-ictus/public/)
+RewriteCond %{REQUEST_METHOD} !POST
+RewriteCond %{REQUEST_URI} ^(.*/)?login/?$
+RewriteRule ^login/?$ %1plataforma-ictus/public/login [R=301,L]
+
+RewriteCond %{REQUEST_METHOD} !POST
+RewriteCond %{REQUEST_URI} ^(.*/)?admin/?(.*)$
+RewriteRule ^admin/?(.*)$ %1plataforma-ictus/public/admin/$1 [R=301,L]
+
+# Laravel y Flow: no aplicar reglas del sitio público PHP
+RewriteRule ^plataforma-ictus(?:/|$) - [L]
+RewriteRule ^flow(?:/|$) - [L]
+
+RewriteRule ^index\.html$ index.php [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+)\.html$ $1.php [R=301,L]
+</IfModule>
