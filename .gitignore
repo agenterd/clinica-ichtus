@@ -1,0 +1,21 @@
+# Credenciales — nunca subir al repo
+includes/cms-config.php
+plataforma-ictus/.env
+
+# Dependencias (instalar con composer install en el servidor)
+plataforma-ictus/vendor/
+plataforma-ictus/node_modules/
+
+# Cache y logs Laravel
+plataforma-ictus/storage/logs/*.log
+plataforma-ictus/bootstrap/cache/*.php
+plataforma-ictus/storage/framework/cache/**
+plataforma-ictus/storage/framework/sessions/**
+plataforma-ictus/storage/framework/views/**
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
